@@ -1,0 +1,15 @@
+# OS / Explorer metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
+._*
+
+# Local backup outputs & logs
+android-backup-*/
+*.log
+*.vcf
+*.zip
+
+# Editor folders
+.vscode/
+.idea/
